@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TablesApi.Core/TablesApi.Core.csproj" />
+  <Project Path="TablesApi.Infrastructure/TablesApi.Infrastructure.csproj" />
+  <Project Path="TablesApi/TablesApi.csproj" />
+</Solution>

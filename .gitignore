@@ -1,0 +1,107 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.tmp
+*.tmp.proj
+*.iobj
+*.ipdb
+*.pch
+*.dll
+*.exe
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio 2015/2017 cache/options
+.vs/
+*.csproj.user
+
+# Rider
+.idea/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+
+# Azure
+*.publishsettings
+*.pubxml
+
+# Secrets
+appsettings.local.json
+appsettings.*.local.json
+secrets.json
+*.pfx
+*.p12
+
+# Database
+*.mdf
+*.ldf
+*.sdf
+
+# Coverage results
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# NCrunch
+*.ncrunch
+*_NCrunch_*
+
+# StyleCop
+StyleCopReport.xml
+
+# Backup files
+*.Backup.tmp
+*.bak
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
